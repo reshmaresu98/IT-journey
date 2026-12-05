@@ -1,0 +1,120 @@
+# How to Deploy Projects on Netlify Using GitHub
+
+## Introduction
+
+Netlify is a web hosting platform that allows developers to publish websites on the internet. It can connect directly to GitHub, making it easier to deploy projects and update websites whenever new changes are pushed to GitHub.
+
+We can deploy multiple projects from a single GitHub repository by selecting the correct project folder.
+
+## 1. Organize Projects in GitHub
+
+A single repository can contain multiple projects in separate folders.
+
+For example:
+
+```text
+my-projects/
+│
+├── calculator/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── weather-app/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
+│
+└── portfolio/
+    ├── index.html
+    ├── styles.css
+    └── script.js
+```
+
+Each project should have its own folder and an `index.html` file.
+
+## 2. Create a Netlify Account
+
+1. Visit https://app.netlify.com/.
+2. Sign up or log in using your GitHub account.
+3. Give Netlify permission to access your GitHub repositories.
+
+## 3. Connect GitHub to Netlify
+
+1. Open the Netlify dashboard.
+2. Click **Add new project** or **Add new site**.
+3. Select **Import an existing project**.
+4. Choose GitHub as your Git provider.
+5. Select the repository containing your project.
+
+## 4. Configure Deployment Settings
+
+Suppose we want to deploy the calculator project.
+
+Use the following settings:
+
+| Setting | Value |
+|---|---|
+| Branch to deploy | `main` |
+| Base directory | `calculator` |
+| Build command | Leave empty |
+| Publish directory | `.` |
+
+### Understanding Deployment Settings
+
+- **Branch:** The GitHub branch containing the project.
+- **Base directory:** The folder where the project files are located.
+- **Build command:** The command used to prepare the website for deployment. Simple HTML, CSS, and JavaScript projects do not need one.
+- **Publish directory:** The folder containing the final website files. A dot (`.`) means the base directory itself.
+
+## 5. Deploy the Website
+
+After configuring the settings:
+
+1. Click **Deploy**.
+2. Wait for Netlify to publish the website.
+3. Netlify will generate a live website URL.
+4. Open the URL to check whether the website works correctly.
+
+## 6. Deploy Multiple Projects
+
+We can deploy different projects from the same GitHub repository.
+
+For example:
+
+| Project | Base directory |
+|---|---|
+| Calculator | `calculator` |
+| Weather App | `weather-app` |
+| Portfolio | `portfolio` |
+
+Each project can have its own Netlify site and live URL.
+
+## 7. Update the Deployed Website
+
+When we make changes to a project:
+
+1. Save the updated files.
+2. Add and commit the changes using Git.
+3. Push the changes to GitHub.
+
+Netlify automatically detects the new commit and deploys the updated website when GitHub deployment is connected.
+
+## Important Points
+
+- We do not need a separate GitHub repository for every small project.
+- Keep different projects in separate folders.
+- Make sure each static website has an `index.html` file.
+- Select the correct base directory during deployment.
+- Check file paths for images, CSS, and JavaScript.
+- Keep the GitHub repository updated.
+
+## Conclusion
+
+Netlify makes website deployment easier by connecting directly to GitHub. We can store multiple projects in one repository and deploy each project separately by choosing its folder in the deployment settings.
+
+## Useful Links
+
+- Netlify: https://www.netlify.com/
+- Netlify Documentation: https://docs.netlify.com/
+- GitHub: https://github.com/
