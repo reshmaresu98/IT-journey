@@ -1,0 +1,92 @@
+# Git vs GitHub: Understanding the Difference
+
+Git and GitHub are two important tools used in software development. Although they are related, they are not the same. Both help developers manage and collaborate on projects.
+
+## 1. What is Git?
+
+**Git** is a version control system that tracks changes made to files in a project.
+
+It allows developers to:
+- Track changes in their code.
+- Save different versions of a project.
+- Go back to an earlier version.
+- Create branches to work on different features.
+- Manage project history.
+
+Git works locally on your computer, so you can use it without an internet connection.
+
+### Common Git Commands
+
+```bash
+git init
+git status
+git add .
+git commit -m "Add project files"
+git log
+git branch
+git checkout
+```
+
+## 2. What is GitHub?
+
+**GitHub** is an online platform that hosts Git repositories. It allows developers to store their code online and collaborate with other developers.
+
+It provides features such as:
+- Hosting repositories online.
+- Sharing projects with others.
+- Collaborating with team members.
+- Reviewing code through pull requests.
+- Reporting and tracking issues.
+- Managing project contributions.
+
+GitHub requires an internet connection for most online activities.
+
+## 3. Difference Between Git and GitHub
+
+| Git | GitHub |
+|---|---|
+| A version control system | An online code hosting platform |
+| Works mainly on your computer | Works online |
+| Tracks changes in files | Stores and shares Git repositories |
+| Can work without internet | Requires internet for online features |
+| Uses commands in a terminal | Provides a web interface and collaboration tools |
+| Developed by Linus Torvalds | Owned by Microsoft |
+
+## 4. How Do Git and GitHub Work Together?
+
+Git and GitHub work together to manage and share projects.
+
+For example, when working on a website:
+
+1. Create a project folder on your computer.
+2. Use Git to track the project.
+3. Add your files using `git add`.
+4. Save your changes using `git commit`.
+5. Connect your local repository to GitHub.
+6. Upload your changes using `git push`.
+
+### Example Commands
+
+```bash
+git init
+git add .
+git commit -m "Initial project"
+git remote add origin YOUR_REPOSITORY_URL
+git push -u origin main
+```
+
+## 5. Important Git and GitHub Terms
+
+- **Repository:** A place where project files and their history are stored.
+- **Commit:** A saved record of changes.
+- **Branch:** A separate line of development.
+- **Push:** Uploading local commits to a remote repository.
+- **Pull:** Fetching and integrating changes from a remote repository.
+- **Clone:** Copying a remote repository to your computer.
+- **Merge:** Combining changes from different branches.
+
+## Conclusion
+
+Git and GitHub are different but work well together. Git helps developers track and manage changes in their projects, while GitHub provides an online platform to store, share and collaborate on those projects.
+
+Understanding both tools is important for developers who want to manage their code professionally.
