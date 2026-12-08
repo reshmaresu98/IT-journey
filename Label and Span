@@ -1,0 +1,57 @@
+# HTML Notes: Label and Span
+
+## 1. The `<label>` Element
+
+The `<label>` element gives a name or description to an input field. It helps users understand what information they need to enter.
+
+**Example:**
+
+```html
+<label for="amount">Amount (Rs.)</label>
+<input type="number" id="amount" placeholder="Enter amount">
+```
+
+**Important points:**
+- `for` connects the label to an input.
+- The `for` value should match the input's `id`.
+- Clicking the label can also focus the related input.
+
+## 2. The `<span>` Element
+
+The `<span>` element is an inline container used to select or style a small part of text without creating a new line.
+
+**Example:**
+
+```html
+<p>Total Balance: <span>Rs. 13,000</span></p>
+```
+
+CSS:
+
+```css
+span {
+    color: blue;
+    font-weight: bold;
+}
+```
+
+Here, only the balance amount receives the CSS styling.
+
+## 3. Difference Between Label and Span
+
+| `<label>` | `<span>` |
+|---|---|
+| Describes a form input | Groups a small part of text |
+| Connects to an input using `for` and `id` | Does not connect to an input |
+| Commonly used in forms | Commonly used for styling text |
+
+## 4. Where Can We Use Them?
+
+In an Expense Tracker:
+
+- **Label:** To identify Transaction Name, Amount, and Transaction Date fields.
+- **Span:** To highlight income amounts, expense amounts, or balance values.
+
+## Key Takeaway
+
+`<label>` makes forms easier to understand and use, while `<span>` helps target specific text for styling. Both are useful HTML elements when building organised web pages.
