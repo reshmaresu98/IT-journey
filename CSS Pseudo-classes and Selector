@@ -1,0 +1,76 @@
+# Understanding CSS Pseudo-classes and the `:nth-child()` Selector
+
+CSS is not only used to style elements with colours, fonts, and spacing. It also allows us to select elements based on their position or state. This is where pseudo-classes become useful.
+
+## What is a CSS Pseudo-class?
+
+A pseudo-class is a keyword added to a CSS selector to style an element when it is in a particular state or position.
+
+For example, we can change a button's appearance when someone moves the mouse over it.
+
+```css
+button:hover {
+    background-color: #1d4ed8;
+}
+```
+
+Here, `:hover` is a pseudo-class. It applies the styling when the mouse pointer is over the button.
+
+## Understanding the `:nth-child()` Selector
+
+The `:nth-child()` selector helps us select an element based on its position among its sibling elements.
+
+For example:
+
+```html
+<div class="card">Income</div>
+<div class="card">Expenses</div>
+<div class="card">Balance</div>
+```
+
+We can style each card differently:
+
+```css
+.card:nth-child(1) {
+    border-top: 4px solid green;
+}
+
+.card:nth-child(2) {
+    border-top: 4px solid red;
+}
+
+.card:nth-child(3) {
+    border-top: 4px solid blue;
+}
+```
+
+In this example:
+- `:nth-child(1)` selects the first child.
+- `:nth-child(2)` selects the second child.
+- `:nth-child(3)` selects the third child.
+
+This is useful when we want to style elements differently without creating a separate class for every element.
+
+## Other Useful CSS Pseudo-classes
+
+**1. `:hover`**
+
+Changes an element's appearance when the mouse pointer moves over it.
+
+**2. `:focus`**
+
+Styles an input when the user selects or focuses on it.
+
+**3. `:first-child`**
+
+Selects the first child element among its siblings.
+
+**4. `:last-child`**
+
+Selects the last child element among its siblings.
+
+## Conclusion
+
+CSS pseudo-classes make web design more flexible. They help us style elements based on their position or interaction state without adding unnecessary HTML classes.
+
+Understanding these selectors makes it easier to create organised and attractive web interfaces.
