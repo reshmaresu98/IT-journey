@@ -1,0 +1,82 @@
+# CSS Grid and Responsive Layouts
+
+## Introduction
+
+CSS Grid is a layout system in CSS that helps us arrange elements into rows and columns. It makes it easier to create organized layouts without using complicated positioning.
+
+It is especially useful when building forms, cards, dashboards, and website sections.
+
+## 1. What is CSS Grid?
+
+CSS Grid allows us to divide a container into rows and columns.
+
+To use Grid, we first apply `display: grid` to a parent element.
+
+```css
+.container {
+    display: grid;
+}
+```
+
+Now the child elements inside the container can be arranged using Grid properties.
+
+## 2. Creating Two Columns
+
+We can create two equal columns using `grid-template-columns`.
+
+```css
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+```
+
+Here:
+
+- `display: grid` enables the Grid layout.
+- `repeat(2, 1fr)` creates two equal columns.
+- `gap: 20px` adds space between rows and columns.
+- `1fr` means one fraction of the available space.
+
+This layout is useful for arranging form fields side by side.
+
+## 3. Making a Layout Responsive
+
+A layout that looks good on a desktop may not look good on a mobile screen.
+
+We can use a CSS media query to change the number of columns on smaller screens.
+
+```css
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+```
+
+This changes the layout to one column when the screen width is 600px or less.
+
+## 4. Understanding the Difference
+
+| Desktop | Mobile |
+|---|---|
+| Two columns | One column |
+| More horizontal space | More vertical space |
+| Fields appear side by side | Fields appear one below another |
+
+## 5. Where Can We Use CSS Grid?
+
+CSS Grid is useful for:
+
+- Registration and contact forms.
+- Dashboard layouts.
+- Product card sections.
+- Image galleries.
+- Website page layouts.
+
+## Conclusion
+
+CSS Grid makes it easier to create clean and organized website layouts. By combining Grid with media queries, we can make our websites work better on different screen sizes.
+
+Learning CSS Grid is an important step toward building responsive websites using HTML and CSS.
