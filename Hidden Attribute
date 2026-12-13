@@ -1,0 +1,12 @@
+### **HTML Hidden Attribute**
+
+1. The `hidden` attribute is used to hide an HTML element from the webpage.
+2. It can be added directly inside an HTML opening tag.
+3. For example, `<div hidden>` hides the entire div section.
+4. Hidden elements do not appear on the webpage.
+5. The `hidden` attribute can be used with inputs, divs, sections, and other HTML elements.
+6. In our Expense Tracker, we used it to hide the **Other Category** input field.
+7. HTML alone cannot automatically show the field when the user selects "Other".
+8. JavaScript is needed to show or hide the section based on the user's selection.
+9. This is useful for creating forms with optional fields.
+10. The `hidden` attribute helps keep a webpage clean and organized.
