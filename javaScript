@@ -1,0 +1,45 @@
+# Introduction to JavaScript
+
+JavaScript is a programming language used to make websites interactive and functional. It works with HTML and CSS to create dynamic web pages.
+
+### Benefits of JavaScript
+- Makes websites interactive.
+- Responds to user actions like clicks and selections.
+- Can show and hide HTML elements.
+- Helps create dynamic website features.
+- Reduces the need to reload a page for many interactions.
+
+### How JavaScript Works
+- HTML creates the structure of a webpage.
+- CSS controls its design and appearance.
+- JavaScript controls its behaviour and functionality.
+
+### Basic JavaScript Syntax
+
+```javascript
+console.log("Hello World!");
+```
+
+- `console` refers to the browser's developer console.
+- `.` connects the console to its method.
+- `log()` displays information.
+- `"Hello World!"` is a string.
+- `;` marks the end of a statement.
+
+### Basic Structure
+
+```javascript
+// This is a comment
+
+const message = "Hello World!";
+
+console.log(message);
+```
+
+- `//` is used to write a single-line comment.
+- `const` declares a variable.
+- `message` is the variable name.
+- `=` assigns a value.
+- `console.log()` displays the value.
+
+JavaScript helps turn a simple webpage into an interactive website.
