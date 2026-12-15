@@ -1,0 +1,68 @@
+# Handling Form Input with JavaScript
+
+JavaScript allows us to collect and work with information entered by users in HTML forms. It helps make forms interactive without reloading the webpage.
+
+### 1. Selecting an HTML Form
+
+We can use `getElementById()` to select an HTML element by its ID.
+
+```javascript
+const transactionForm = document.getElementById("transaction-form");
+```
+
+Here, `transactionForm` stores the selected form element.
+
+### 2. Listening for Form Submission
+
+The `addEventListener()` method listens for an event. We use the `"submit"` event to detect when a user submits a form.
+
+```javascript
+transactionForm.addEventListener("submit", function(event) {
+    // Code runs when the form is submitted
+});
+```
+
+### 3. Preventing Page Reload
+
+```javascript
+event.preventDefault();
+```
+
+By default, submitting an HTML form may reload the page. `preventDefault()` stops this behaviour so JavaScript can handle the form data.
+
+### 4. Collecting User Input
+
+We can use `.value` to get the information entered or selected by the user.
+
+```javascript
+const description = document.getElementById("description").value;
+const amount = document.getElementById("amount").value;
+const date = document.getElementById("date").value;
+```
+
+The same method can collect transaction type and category.
+
+### 5. Displaying Data in the Console
+
+```javascript
+console.log(description);
+console.log(amount);
+console.log(date);
+```
+
+`console.log()` helps us check the values collected from the form in the browser's Developer Tools.
+
+### Key Points
+
+- `getElementById()` selects an HTML element using its ID.
+- `addEventListener()` listens for an event.
+- `"submit"` detects form submission.
+- `event.preventDefault()` prevents the default form behaviour.
+- `.value` retrieves the value of an input field.
+- `console.log()` displays information in the browser console.
+
+### Practical Application
+
+In my Expense Tracker project, I used JavaScript to collect transaction details such as type, description, category, amount, and date. This is the first step toward displaying transactions and calculating income and expenses dynamically.
+
+**Conclusion:** JavaScript form handling helps us collect user information and build interactive web applications.
