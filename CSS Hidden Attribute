@@ -1,0 +1,47 @@
+# CSS Hidden Attribute
+
+The `hidden` attribute in HTML is used to hide an element from a webpage. CSS can control how hidden elements are displayed.
+
+### 1. Basic HTML Example
+
+```html
+<div hidden>
+    This content is hidden.
+</div>
+```
+
+The `hidden` attribute makes the element invisible on the webpage.
+
+### 2. CSS Attribute Selector
+
+We can use the `[hidden]` selector to target elements that have the hidden attribute.
+
+```css
+[hidden] {
+    display: none;
+}
+```
+
+- `[hidden]` selects elements with the hidden attribute.
+- `display: none` removes the element from the page layout, so it takes up no space.
+
+### 3. Practical Example
+
+In my Expense Tracker project, I used the hidden attribute to hide the Other Category input field until the user selects the Other option.
+
+```html
+<div id="other-category-group" hidden>
+    <label for="other-category">Other Category</label>
+    <input type="text" id="other-category">
+</div>
+```
+
+```css
+[hidden] {
+    display: none !important;
+}
+```
+
+### Key Point
+
+The `[hidden]` CSS selector helps target hidden HTML elements and control their visibility. It is useful when creating interactive forms and webpages.
