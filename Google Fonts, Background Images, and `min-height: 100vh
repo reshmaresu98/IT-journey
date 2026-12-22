@@ -1,0 +1,179 @@
+# Learning CSS: Google Fonts, Background Images, and `min-height: 100vh`
+
+CSS helps us control the appearance and layout of a webpage. We can use it to add different fonts, display background images, and control the height of elements. In this article, we will learn about three useful CSS concepts.
+
+## 1. Google Fonts in CSS
+
+Google Fonts is a free library of fonts that we can use to improve the appearance of text on a website. Instead of using only the default fonts available on a computer, we can choose from many different font styles.
+
+### How to use Google Fonts
+
+**Step 1: Choose a font**
+
+Visit [Google Fonts](https://fonts.google.com/) and search for a font. For example, we can choose the **Orbitron** font, which is suitable for technology, space, and futuristic designs.
+
+**Step 2: Add the font to HTML**
+
+Copy the font link provided by Google Fonts and place it inside the `<head>` section of your HTML file.
+
+Example:
+
+```html
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+```
+
+**Step 3: Apply the font using CSS**
+
+```css
+body {
+    font-family: "Orbitron", sans-serif;
+}
+```
+
+### Understanding `font-family`
+
+- `Orbitron` is the selected font.
+- `sans-serif` is the fallback font used if Orbitron cannot load.
+
+Google Fonts makes it easy to give a website its own visual identity.
+
+## 2. Adding a Background Image in CSS
+
+A background image is an image displayed behind the content of an HTML element. It can make a webpage more attractive and help create a particular design or atmosphere.
+
+We can add a background image using the `background-image` property.
+
+### Example
+
+```css
+body {
+    background-image: url("images/space.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+```
+
+### Understanding the CSS properties
+
+**`background-image`**
+
+This property adds an image to the background of an element.
+
+```css
+background-image: url("images/space.jpg");
+```
+
+The `url()` function tells CSS where the image is located. The path must match the actual image location in your project.
+
+**`background-size: cover`**
+
+This makes the image cover the entire background area. The image may be cropped to fit the available space.
+
+**`background-position: center`**
+
+This places the central part of the image in the center of the background area.
+
+**`background-repeat: no-repeat`**
+
+By default, a small background image may repeat horizontally and vertically. This property prevents the image from repeating.
+
+These properties are useful when creating landing pages, portfolios, banners, and other website designs.
+
+## 3. Understanding `min-height: 100vh`
+
+The `min-height` property sets the minimum height of an element. It allows an element to grow when its content needs more space.
+
+The value `100vh` means 100% of the viewport height.
+
+A viewport is the visible area of a webpage on the user's screen.
+
+### Example
+
+```css
+body {
+    min-height: 100vh;
+}
+```
+
+### What does `100vh` mean?
+
+- `vh` stands for viewport height.
+- `1vh` represents 1% of the viewport height.
+- `100vh` represents the full height of the viewport.
+
+For example, if the visible screen height is 800 pixels, then:
+
+- `100vh` = 800px
+- `50vh` = 400px
+- `25vh` = 200px
+
+### Why use `min-height` instead of `height`?
+
+There is an important difference between these two properties.
+
+```css
+height: 100vh;
+```
+
+This sets the element's height to exactly the viewport height. Content may overflow if it needs more space.
+
+```css
+min-height: 100vh;
+```
+
+This sets the minimum height to the viewport height, but allows the element to become taller when more content is added.
+
+For this reason, `min-height: 100vh` is useful for creating full-screen sections and webpage layouts that should fill at least the entire screen.
+
+## 4. Combining These Concepts
+
+We can use all three concepts together to create a simple space-themed webpage.
+
+**HTML:**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Exploration</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Explore the Universe</h1>
+    <p>Discover the beauty of space.</p>
+</body>
+</html>
+```
+
+**CSS:**
+
+```css
+body {
+    min-height: 100vh;
+    background-image: url("images/space.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: "Orbitron", sans-serif;
+}
+```
+
+## Conclusion
+
+Google Fonts, background images, and `min-height: 100vh` are useful CSS concepts for building attractive and responsive webpages.
+
+- Google Fonts helps us use different font styles.
+- `background-image` allows us to display images behind webpage content.
+- `min-height: 100vh` ensures that an element is at least as tall as the visible screen.
+
+Understanding these basic properties gives us more control over webpage design and helps us create better projects as we continue learning CSS.
