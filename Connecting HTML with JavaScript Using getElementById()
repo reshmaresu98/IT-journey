@@ -1,0 +1,71 @@
+# Connecting HTML with JavaScript Using getElementById()
+
+JavaScript makes a webpage interactive by allowing us to access and work with HTML elements.
+
+One common method is `document.getElementById()`. It selects an HTML element using its unique ID.
+
+## 1. Understanding getElementById()
+
+Example HTML:
+
+```html
+<input type="number" id="amount">
+```
+
+JavaScript:
+
+```javascript
+const amountInput = document.getElementById("amount");
+```
+
+Here, JavaScript finds the input element with the ID `amount` and stores it in a variable called `amountInput`.
+
+## 2. Connecting Multiple HTML Elements
+
+We can use the same method to select different elements.
+
+```javascript
+const transactionForm = document.getElementById("transaction-form");
+
+const descriptionInput = document.getElementById("description");
+
+const amountInput = document.getElementById("amount");
+
+const typeInput = document.getElementById("type");
+
+const transactionList = document.getElementById("transaction-list");
+```
+
+Each variable stores a reference to a particular HTML element.
+
+## 3. Why Do We Use const?
+
+The `const` keyword declares a variable whose value cannot be reassigned.
+
+For example:
+
+```javascript
+const amountInput = document.getElementById("amount");
+```
+
+We use `const` here because we do not need to assign a different element to this variable.
+
+## 4. Why Is This Important?
+
+Connecting HTML elements with JavaScript allows us to:
+
+- Read information entered by users.
+- Handle form submissions.
+- Display new content on a webpage.
+- Update values dynamically.
+- Make webpages interactive.
+
+## 5. Practical Example: Expense Tracker
+
+In an Expense Tracker project, JavaScript needs to access the transaction form, amount input, transaction type, and history list.
+
+By selecting these elements with `getElementById()`, we can later use JavaScript to add transactions and update the income, expenses, and balance.
+
+## Conclusion
+
+`document.getElementById()` is one of the basic methods used to connect JavaScript with HTML. Understanding how to select HTML elements is an important first step toward building interactive websites.
