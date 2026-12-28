@@ -1,0 +1,47 @@
+# Using GIF Backgrounds and Understanding HTML Containers
+
+While working on my Space Exploration project, I discovered some useful websites for finding images and learned how adding a new `<div>` can change the structure and layout of a webpage.
+
+## 1. Finding Images and Animations for Websites
+
+A website does not always need plain backgrounds or static images. We can use photographs and animations to make its design more attractive.
+
+Here are two useful websites I discovered:
+
+### GIPHY
+
+Website: https://giphy.com/
+
+GIPHY provides animated GIFs that can be used for website backgrounds, decorations, and other visual elements.
+
+For my Space Exploration project, I used an animated GIF as the background of the hero section to give the page a more dynamic appearance.
+
+### Unsplash
+
+Website: https://unsplash.com/
+
+Unsplash provides high-quality photographs that can be used in website backgrounds, banners, and different sections.
+
+It is especially useful when looking for nature, technology, space, and other photography.
+
+## 2. How Adding a New `<div>` Changed My Layout
+
+One important change I made was creating a new `<div>` with the class `hero`.
+
+Previously, my logo, heading, and buttons were directly inside the `<body>`. I moved these elements inside a single container.
+
+This small HTML change made a big difference.
+
+Instead of applying the background image to the entire body, I could now apply it only to the `.hero` section.
+
+Now the logo, heading, and buttons belong to the same section and appear over the animated background.
+
+I also added a separate "Terms and conditions apply" heading outside the hero container.
+
+This helped me understand that a `<div>` is not just an empty HTML element. It can group related elements so that we can style and position them together.
+
+## What I Learned
+
+This update helped me understand how HTML structure and CSS styling work together. I also discovered useful resources like GIPHY and Unsplash for finding visual content for future projects.
+
+Sometimes, adding just one container can give us much better control over an entire section of a webpage.
