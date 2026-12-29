@@ -1,0 +1,27 @@
+# Understanding CSS Text Shadow
+
+CSS `text-shadow` is used to add shadow effects to text. It can make headings and other text look more attractive and help them stand out on a webpage.
+
+## How Text Shadow Works
+
+The `text-shadow` property controls the shadow behind the text. It mainly uses four values:
+
+- **Horizontal offset:** Moves the shadow left or right.
+- **Vertical offset:** Moves the shadow up or down.
+- **Blur radius:** Controls how soft or sharp the shadow looks.
+- **Color:** Sets the shadow color.
+
+## Why Use Text Shadow?
+
+Text shadow can help to:
+
+- Make headings more noticeable.
+- Add depth to text.
+- Improve the visual appearance of a webpage.
+- Create different text styles and effects.
+
+## What I Learned
+
+I learned how CSS text shadow works and how changing its values affects the appearance of text. I also understood how small CSS styling properties can make a webpage look more polished and attractive.
+
+**Practice:** Experiment with different shadow directions, blur values, and colors to understand how each one changes the text appearance.
