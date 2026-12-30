@@ -1,0 +1,52 @@
+# CSS Text Shadow and HTML Lang Attribute
+
+## 1. CSS Text Shadow
+
+The CSS `text-shadow` property adds a shadow effect to text. It can make headings and other text stand out and improve the visual appearance of a webpage.
+
+### How Text Shadow Works
+
+The `text-shadow` property uses four main values:
+
+- **Horizontal offset:** Moves the shadow left or right.
+- **Vertical offset:** Moves the shadow up or down.
+- **Blur radius:** Controls how soft or sharp the shadow looks.
+- **Color:** Defines the shadow color.
+
+### Why Use Text Shadow?
+
+- Makes headings more noticeable.
+- Adds depth to text.
+- Improves the visual design of a webpage.
+- Creates attractive text effects.
+
+Changing the shadow values helps create different styles. A small blur creates a subtle shadow, while a larger blur creates a softer and more visible effect.
+
+## 2. HTML Lang Attribute
+
+The `lang` attribute specifies the language of an HTML document or a particular HTML element.
+
+It is commonly added to the opening HTML tag to identify the main language used on the webpage.
+
+### Why Is the Lang Attribute Important?
+
+- Helps screen readers pronounce content correctly.
+- Helps browsers understand the language of the webpage.
+- Supports accessibility.
+- Helps search engines understand the page language.
+
+### Common Language Codes
+
+| Language | Code |
+|---|---|
+| English | `en` |
+| Nepali | `ne` |
+| Hindi | `hi` |
+| Japanese | `ja` |
+| French | `fr` |
+
+### Additional Learning Resources
+
+1. [MDN Web Docs – HTML Lang Attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/lang)
+2. [W3C – Declaring Language in HTML](https://www.w3.org/International/questions/qa-html-language-declarations.en.html)
+3. [W3C – Language Attribute Accessibility](https://www.w3.org/WAI/WCAG22/Techniques/html/H57)
